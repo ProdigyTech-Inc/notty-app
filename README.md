@@ -12,8 +12,8 @@ Get the latest version from **[Releases](https://github.com/ProdigyTech-Inc/nott
 
 | Platform | File | Requires |
 |---|---|---|
-| macOS | `Notty-<version>-macos-arm64.dmg` | Apple silicon, macOS 14 or later |
-| Linux | `notty-<version>-linux-x86_64.tar.gz` | x86_64, GTK 4.18 and libadwaita 1.7 or later (e.g. Fedora 42, Ubuntu 25.04, Arch) |
+| macOS | `Notty-macos-arm64.dmg` | Apple silicon, macOS 14 or later |
+| Linux | `notty-linux-x86_64.tar.gz` | x86_64, GTK 4.18 and libadwaita 1.7 or later (e.g. Fedora 42, Ubuntu 25.04, Arch) |
 
 iPhone, iPad and Android versions will be in the App Store and Google Play.
 
@@ -24,8 +24,8 @@ iPhone, iPad and Android versions will be in the App Store and Google Play.
 **Linux:**
 
 ```sh
-tar xzf notty-*-linux-x86_64.tar.gz
-cd notty-*-linux-x86_64
+tar xzf notty-linux-x86_64.tar.gz
+cd notty-linux-x86_64
 ./install.sh            # installs ~/.local/bin/notty and adds Notty to your applications menu
 ```
 
@@ -46,7 +46,7 @@ RWTzltL5/8o3NDFD053qSlc3kjDdfziBVcS6vwFJWJ0rN3bZ9y/LNIij
 ```
 
 ```sh
-minisign -Vm notty-<version>-linux-x86_64.tar.gz -P RWTzltL5/8o3NDFD053qSlc3kjDdfziBVcS6vwFJWJ0rN3bZ9y/LNIij
+minisign -Vm notty-linux-x86_64.tar.gz -P RWTzltL5/8o3NDFD053qSlc3kjDdfziBVcS6vwFJWJ0rN3bZ9y/LNIij
 ```
 
 ## Your notes
